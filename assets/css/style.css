@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    font-family: 'Roboto', arial, sans-serif;
+    background-color: #202124;
+    color: #e8eaed;
+}
+
+.topo-site{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 30px;
+    align-items: center;
+}
+
+.topo-site a{
+    margin-right: 20px;
+    color: #e8eaed;
+    font-size: 13px;
+    text-decoration: none;
+    opacity: 0.85;
+}
+
+.topo-site a:hover{
+    text-decoration: underline;
+}
+
+.topo_direito{
+    display: flex;
+    align-items: center;
+    min-width: 13vw;
+    justify-content: space-between;
+}
+
+.corpo-site{
+    display: flex;
+    flex: 1;
+    margin-top: 12%;
+    flex-direction: column;
+}
+
+.corpo-site img{
+    object-fit: contain;
+    height: 100px;
+}
+
+.material-symbols-outlined {
+    cursor: pointer;
+    user-select: none; /* Evita que o usuário selecione o texto do ícone por acidente */
+}
+
+.busca_campo{
+    display: flex;
+    align-items: center;
+    border: 1px solid #5f6368;
+    border-radius: 999px;
+    height: 30px;
+    width: 90%;
+    padding: 10px 20px;
+    margin: 0 auto;
+    margin-top: 40px;
+    max-width: 584px;
+    background-color: #303134;
+}
+
+.busca_campo input{
+    flex: 1;
+    background-color: transparent;
+    border: none;
+    margin: 0 10px; /* Espaço entre lupa e microfone */
+    font-size: 16px;
+    color: #e8eaed;
+    outline: none; /* Remove aquela borda azul */
+    transition: box-shadow 0.2s ease;
+}
+
+.busca_campo:focus-within {
+    box-shadow: 0 1px 6px rgba(255,255,255,0.2);
+}
+
+.busca_btns{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.busca_btns button{
+    background-color: #303134;
+    border: 1px solid #303134;
+    padding: 10px 20px;
+    margin: 0 5px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    color: #e8eaed;
+}
+
+.busca_btns button:hover {
+    border: 1px solid #5f6368;
+}
+
+form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer {
+    background-color: #171717;
+    width: 100%;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.54); /* Texto levemente transparente */
+    margin-top: auto; /* Empurra o rodapé para o final da página se usar flex no body */
+}
+
+.rodape_linha_um {
+    padding: 15px 30px;
+    border-bottom: 1px solid #3c4043; /* Linha fina divisória */
+}
+
+.rodape_linha_dois {
+    display: flex;
+    justify-content: space-between; /* Links para a esquerda e direita */
+    padding: 15px 30px;
+    flex-wrap: wrap; /* Para não quebrar em telas pequenas */
+}
+
+.rodape_links_esquerda a, 
+.rodape_links_direita a {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.54);
+    margin-right: 25px;
+}
+
+.rodape_links_esquerda a:hover, 
+.rodape_links_direita a:hover {
+    text-decoration: underline;
+}
